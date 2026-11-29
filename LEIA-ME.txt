@@ -1,0 +1,36 @@
+# Estagia+ — pacote para Netlify
+
+Este projeto adapta o HTML original para funcionar fora do Claude.
+
+## O que foi alterado
+- A conversa e a extração do perfil usam a API oficial da Anthropic via Netlify Function.
+- A chave da Anthropic fica no servidor, em variável de ambiente; nunca no HTML.
+- As avaliações são guardadas no Netlify Blobs.
+- A página de resultados é protegida por um PIN de administração.
+- Foi incluído manifesto e service worker para permitir instalação como PWA.
+
+## Antes de publicar
+1. Crie uma chave em https://platform.claude.com/settings/keys.
+2. A API da Anthropic é cobrada separadamente da assinatura Claude. Configure limites de gastos no Console.
+3. Publique este projeto no Netlify por integração com Git ou Netlify CLI. O deploy manual de arquivos estáticos não publica a Function.
+
+## Variáveis de ambiente no Netlify
+Em Project configuration → Environment variables, adicione:
+- `ANTHROPIC_API_KEY` = sua chave da API Anthropic (marque como segredo; escopo Functions).
+- `ADMIN_PIN` = um PIN forte escolhido por você (escopo Functions).
+- Opcional: `CLAUDE_MODEL` = `claude-sonnet-5-5` (modelo padrão do projeto).
+
+Depois de alterar variáveis, faça um novo deploy.
+
+## Publicar pelo GitHub (pelo celular ou computador)
+1. Extraia este ZIP.
+2. No GitHub, crie um repositório novo e envie todos os arquivos e pastas deste projeto (incluindo `public`, `netlify`, `package.json` e `netlify.toml`).
+3. No Netlify, escolha Add new project → Import an existing project e conecte esse repositório.
+4. Confirme o build command `npm run build` e publish directory `public`.
+5. Configure as variáveis de ambiente acima e faça o deploy.
+
+## Observações importantes
+- A chave da API não deve ser colada no HTML, no GitHub ou enviada em conversas.
+- O PIN protege apenas a tela de resultados; escolha um PIN exclusivo e não o compartilhe com participantes.
+- O projeto usa Netlify Blobs para guardar avaliações. Os dados ficam no armazenamento do site.
+- A API pública pode gerar custos conforme as pessoas usam a conversa. Configure limites e acompanhe o uso na Anthropic.

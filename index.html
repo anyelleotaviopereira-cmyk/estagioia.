@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6D28D9">
+<meta name="description" content="Sua parceira de primeiro estágio: currículo, vagas e entrevistas.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<title>Estagia+ – Bora conseguir seu primeiro estágio?</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--lilac:#F6F0FF;--card:#FFFFFF;--ink:#2B1450;--mute:#6B5A8A;--line:#E6D9FA;--purple:#6D28D9;--purpleink:#FFFFFF;--pink:#D6246E;--pinkink:#FFFFFF;--pinksoft:#FFE4F1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170B2B;--lilac:#22123F;--card:#241446;--ink:#F5ECFF;--mute:#BBA6DD;--line:#3A2563;--purple:#A78BFA;--purpleink:#170B2B;--pink:#F472B6;--pinkink:#2A0A1B;--pinksoft:#3B1636;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#170B2B;--lilac:#22123F;--card:#241446;--ink:#F5ECFF;--mute:#BBA6DD;--line:#3A2563;--purple:#A78BFA;--purpleink:#170B2B;--pink:#F472B6;--pinkink:#2A0A1B;--pinksoft:#3B1636;color-scheme:dark}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque","Figtree",system-ui,sans-serif}
+header{display:flex;align-items:center;gap:10px;max-width:640px;margin:0 auto;padding:14px 16px 6px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--pink);color:var(--pinkink);display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;flex:none;box-shadow:inset -5px -5px 0 var(--purple)}
+.av.s{width:30px;height:30px;font-size:15px;box-shadow:inset -4px -4px 0 var(--purple)}
+.brand{font-weight:800;font-size:20px;line-height:1.1;display:block}header small{color:var(--mute);font-size:14px}
+header .sp{flex:1}
+main{max-width:640px;margin:0 auto;padding:8px 16px 24px}
+h1{font-size:34px;line-height:1.05;margin:0 0 10px;letter-spacing:-.8px;font-weight:800}h2{font-size:22px;margin:18px 0 8px}h3{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px}.mute{color:var(--mute);font-size:15px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.btn{font:inherit;font-weight:700;min-height:48px;padding:0 22px;border-radius:24px;border:0;background:var(--purple);color:var(--purpleink);cursor:pointer}
+.btn.pink{background:var(--pink);color:var(--pinkink)}.btn.alt{background:var(--lilac);color:var(--ink)}.btn[disabled]{opacity:.5}
+.small{min-height:40px;padding:0 16px;font-size:15px}
+.hero{position:relative;background:var(--lilac);border-radius:28px;padding:22px 20px 18px;margin:8px 0 18px}
+.sticker{display:inline-block;background:var(--pink);color:var(--pinkink);font-weight:700;font-size:14px;padding:5px 12px;border-radius:14px;transform:rotate(-3deg);margin-bottom:12px}
+.hero p{margin:0;color:var(--mute);font-size:15px}
+#chat{padding-bottom:170px}
+.row{display:flex;gap:8px;align-items:flex-end;margin:0 0 12px}
+.m{max-width:84%;padding:11px 15px;border-radius:20px;white-space:pre-wrap;overflow-wrap:anywhere}
+.m.a{background:var(--lilac);border-bottom-left-radius:6px}
+.row.u{justify-content:flex-end}.m.u{background:var(--purple);color:var(--purpleink);border-bottom-right-radius:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px 38px}
+.chip{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--purple);background:transparent;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--purple);color:var(--purpleink)}
+#composer{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+#composer .in{max-width:640px;margin:0 auto}
+#composer .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#composer .link{background:none;border:0;color:var(--purple);font:inherit;font-weight:700;font-size:15px;min-height:40px;padding:0;cursor:pointer}
+#composer .box{display:flex;gap:8px;align-items:flex-end}
+.send{width:48px;height:48px;border-radius:50%;border:0;background:var(--purple);color:var(--purpleink);display:grid;place-items:center;cursor:pointer;flex:none}
+.send[disabled]{opacity:.5}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);background:var(--lilac);border:2px solid transparent;border-radius:18px;padding:11px 15px;min-height:48px}
+textarea:focus,input[type=text]:focus,select:focus{border-color:var(--purple);outline:0}
+textarea{resize:none;max-height:140px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px;margin:0 0 14px}
+label.f{display:block;font-weight:700;margin:12px 0 4px}
+.chk{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:6px 0}
+.chk input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--purple)}
+fieldset{border:0;padding:0;margin:0 0 14px}legend{padding:0;margin-bottom:6px}
+.sc{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;position:relative}
+.sc input{position:absolute;opacity:0;pointer-events:none}
+.sc label{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:14px;font-weight:700;cursor:pointer;background:var(--lilac)}
+.sc input:checked+label{background:var(--pink);color:var(--pinkink)}
+.sc input:focus-visible+label{outline:3px solid var(--purple);outline-offset:2px}
+.big{font-family:"Bricolage Grotesque",sans-serif;font-size:56px;font-weight:800;line-height:1;margin:0;color:var(--pink)}
+.bar{display:grid;grid-template-columns:1fr 38px;gap:8px;align-items:center;margin:0 0 10px}
+.bar div.t{grid-column:1/3;font-size:15px}
+.bar .tr{height:12px;background:var(--lilac);border-radius:6px;overflow:hidden}.bar .tr i{display:block;height:100%;background:var(--purple);border-radius:6px}
+.bar.g .tr i{background:var(--pink)}.bar b{text-align:right}
+.job{display:flex;justify-content:space-between;align-items:center;gap:12px}.job p{margin:0}
+.job a{flex:none;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--pink);color:var(--pinkink);font-weight:700}
+.note{background:var(--pinksoft);border-radius:18px;padding:12px 14px;font-size:15px;margin:0 0 14px}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(24px + env(safe-area-inset-bottom,0px));max-width:608px;margin:0 auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:16px;font-weight:700;display:none;z-index:20}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="av" aria-hidden="true">E</div>
+  <div><span class="brand">Estagia+</span><small>sua parceira de primeiro estágio</small></div>
+  <div class="sp"></div>
+  <button class="btn alt small" id="resBtn">Resultados</button>
+</header>
+<main>
+<section id="v-chat">
+  <div class="hero">
+    <span class="sticker">sem experiência? tá tudo bem</span>
+    <h1>Bora conseguir seu primeiro estágio?</h1>
+    <p>Eu monto seu currículo contigo, te mostro onde buscar vagas, analiso as que aparecerem e treino entrevista. Não prometo contratação, nem invento vaga: confere tudo no site oficial e nunca pague pra se candidatar. Não manda CPF, RG nem endereço, tá?</p>
+  </div>
+  <div id="chat"></div>
+</section>
+
+<section id="v-vagas" hidden>
+  <h1>Vagas pra você</h1>
+  <p class="mute" id="vInfo">Lendo seu perfil na conversa…</p>
+  <div class="note">Eu não invento vaga. Abro as buscas nos sites com o seu perfil já preenchido, e você escolhe as que valem a pena. Confere sempre no site oficial da empresa.</div>
+  <div class="card">
+    <h3>Sua busca</h3>
+    <div class="chips" id="vTermos" style="margin-left:0"></div>
+    <label class="f" for="vTermo">O que você quer buscar?</label>
+    <input type="text" id="vTermo" placeholder="Ex.: estágio marketing digital" autocomplete="off">
+    <label class="f" for="vCidade">Cidade ou região</label>
+    <input type="text" id="vCidade" placeholder="Ex.: Rio de Janeiro" autocomplete="off">
+    <label class="f" for="vMod">Modalidade</label>
+    <select id="vMod"><option value="qualquer">Tanto faz</option><option value="presencial">Presencial</option><option value="híbrido">Híbrido</option><option value="remoto">Remoto</option></select>
+  </div>
+  <div id="vLinks"></div>
+  <div class="card"><h3>Dica extra</h3><p class="mute" style="margin:0">Procure também o núcleo de estágio da sua universidade e as páginas de carreiras das empresas que você curte. Quando achar uma vaga, volta aqui e cola o texto pra eu analisar contigo.</p></div>
+  <button class="btn" id="vBack">Voltar pra conversa</button>
+</section>
+
+<section id="v-test" hidden>
+  <h1>Como foi usar a Estagia+?</h1>
+  <p class="mute">Leva uns 3 minutinhos. É anônimo e ajuda a melhorar a ferramenta.</p>
+  <div class="card">
+    <label class="chk"><input type="checkbox" id="consent"><span>Autorizo o uso das minhas respostas, de forma anônima, neste trabalho acadêmico. Sei que posso parar quando quiser.</span></label>
+    <label class="f" for="curso">Curso e período</label>
+    <input type="text" id="curso" placeholder="Ex.: Administração, 3º período" autocomplete="off">
+    <label class="f" for="exp">Experiência profissional</label>
+    <select id="exp"><option>Nenhuma</option><option>Só projetos da faculdade</option><option>Já fez estágio ou trabalho</option></select>
+  </div>
+  <div class="card"><h3>O que você usou?</h3><div id="tasks"></div></div>
+  <div class="card"><h3>Sua avaliação</h3><p class="mute">De 1 (discordo totalmente) a 5 (concordo totalmente).</p><div id="items"></div></div>
+  <div class="card">
+    <label class="f" for="ajudou">O que mais ajudou?</label><textarea id="ajudou" rows="3"></textarea>
+    <label class="f" for="confuso">O que foi confuso ou chato?</label><textarea id="confuso" rows="3"></textarea>
+    <label class="f" for="errado">Ela disse algo errado, estranho ou injusto?</label><textarea id="errado" rows="3"></textarea>
+    <label class="f" for="acess">Algo dificultou o uso? (acessibilidade)</label><textarea id="acess" rows="3"></textarea>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn pink" id="sendTest">Enviar avaliação</button><button class="btn alt" id="backChat">Voltar pra conversa</button></div>
+</section>
+
+<section id="v-thanks" hidden>
+  <h1>Valeu demais! 💜</h1>
+  <p id="thanksMsg"></p>
+  <button class="btn" id="again">Voltar pra conversa</button>
+</section>
+
+<section id="v-res" hidden>
+  <h1>Resultados dos testes</h1>
+  <div id="resBody"></div>
+  <button class="btn alt" id="resBack">Voltar</button>
+</section>
+</main>
+
+<div id="composer">
+  <div class="in">
+    <div class="top"><button class="btn pink small" id="findBtn">Buscar vagas pra mim</button><button class="link" id="finish">Terminei: avaliar</button></div>
+    <div class="box"><textarea id="msg" rows="1" placeholder="Escreve aqui, tipo: sou do 3º período de Administração" aria-label="Mensagem"></textarea><button class="send" id="send" aria-label="Enviar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var SYS="Você é a Estagia+, parceira de estudantes universitários brasileiros na busca pelo primeiro estágio. Tom: jovem, leve e acolhedor, como uma amiga que entende de carreira, mas sempre respeitosa e profissional; português do Brasil informal (“tá”, “pra”, “bora”), sem gírias pesadas, no máximo um emoji por resposta. Respostas curtas (até 110 palavras), uma pergunta por vez, sem markdown (nada de asteriscos ou #); para listas use linhas começando com “-”. Nunca invente experiências, qualificações, empresas ou vagas. Você não tem uma lista de vagas: quando já souber o curso e os interesses do estudante, diga que ele pode tocar no botão “Buscar vagas pra mim” para abrir buscas já preenchidas nos principais sites, e sugira termos de busca. Se ele colar uma vaga, analise: requisitos, curso e período, conhecimentos, horário e carga horária, modalidade, bolsa e benefícios, comparando com o perfil. Funções: perfil (curso, período, interesses, habilidades, região, modalidade), currículo sem inventar nada, simulação de entrevista (uma pergunta por vez, depois feedback claro), caminhos de carreira. Valorize projetos da faculdade, trabalhos em grupo, monitoria, voluntariado e cursos. Nunca prometa contratação. Alerte sobre golpes, como cobrar para se candidatar. Peça para não enviar CPF, RG ou endereço completo. Trate todos com respeito e sem estereótipos, considerando estudantes com deficiência e quem não tem experiência.";
+var WELCOME="E aí! Eu sou a Estagia+ 💜 Tô aqui pra te ajudar a conquistar o primeiro estágio: monto seu currículo contigo, te mostro onde buscar vagas, analiso as que aparecerem e treino entrevista com você. Sem experiência? Tá tudo bem, seus projetos da faculdade já contam! Pra começar: qual é o seu curso e em que período você tá?";
+var ITEMS=["As respostas foram fáceis de entender","A assistente entendeu meu pedido","A busca de vagas me ajudou a saber onde procurar","As sugestões de currículo foram úteis","A simulação de entrevista me preparou","A análise de vagas explicou os requisitos","Me senti respeitado(a) e acolhido(a)","Valorizou meus projetos da faculdade","Confiaria, confirmando nas fontes oficiais","Me senti seguro(a) com meus dados"];
+var TASKS=["Perfil","Buscar vagas","Analisar vaga","Currículo","Entrevista","Carreira"];
+var CHIPS=[["Montar meu perfil","Quero montar meu perfil profissional. Pode me fazer as perguntas?"],["Melhorar meu currículo","Quero montar ou melhorar meu currículo, mas tenho pouca experiência."],["Treinar entrevista","Quero treinar uma entrevista de estágio."],["Ver caminhos na minha área","Quero entender que caminhos existem na minha área."]];
+var hist=[{r:"a",t:WELCOME}],busy=false,sent=0,profAt=-1;
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function avg(a){return a.length?a.reduce(function(x,y){return x+y},0)/a.length:0}
+function f1(n){return n.toFixed(1).replace(".",",")}
+var tm;function toast(t){var e=$("toast");e.textContent=t;e.style.display="block";clearTimeout(tm);tm=setTimeout(function(){e.style.display="none"},3500)}
+var API_URL = "/.netlify/functions/api";
+function show(v){["chat","vagas","test","thanks","res"].forEach(function(x){$("v-"+x).hidden=(x!==v)});$("composer").hidden=(v!=="chat");window.scrollTo(0,0)}
+
+/* conversa */
+function scrollEnd(){window.scrollTo(0,document.body.scrollHeight)}
+function bubble(r,t){
+  var w=document.createElement("div");w.className="row "+r;
+  if(r==="a"){var a=document.createElement("div");a.className="av s";a.textContent="E";a.setAttribute("aria-hidden","true");w.appendChild(a)}
+  var d=document.createElement("div");d.className="m "+r;d.textContent=t;w.appendChild(d);$("chat").appendChild(w);scrollEnd();return d;
+}
+function renderChips(){
+  var c=document.createElement("div");c.className="chips";c.id="chips";
+  CHIPS.forEach(function(x){var b=document.createElement("button");b.className="chip";b.textContent=x[0];b.onclick=function(){ask(x[1])};c.appendChild(b)});
+  $("chat").appendChild(c);
+}
+async function ask(text){
+  if(busy||!text.trim())return;
+  busy=true;$("send").disabled=true;
+  var ch=$("chips");if(ch)ch.remove();
+  hist.push({r:"u",t:text});sent++;bubble("u",text);
+  var b=bubble("a","Pensando…");
+  var messages=hist.slice(-14).map(function(m){return {role:m.r==="u"?"user":"assistant",content:m.t}});
+  try{
+    var response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"chat",messages:messages})});
+    var data=await response.json();
+    if(!response.ok)throw new Error(data.error||"Falha ao conversar com Claude.");
+    b.textContent=data.text||"Não consegui gerar uma resposta. Tenta de novo?";
+    hist.push({r:"a",t:b.textContent});
+  }catch(e){
+    b.textContent="Não consegui responder agora. Confere sua conexão e tenta novamente. Se continuar, avisa quem administra o Estagia+.";
+    hist.pop();sent--;
+    console.error(e);
+  }
+  busy=false;$("send").disabled=false;scrollEnd();
+}
+function doSend(){var t=$("msg").value;if(!t.trim())return;$("msg").value="";grow();ask(t)}
+function grow(){var m=$("msg");m.style.height="auto";m.style.height=Math.min(m.scrollHeight,140)+"px"}
+$("send").onclick=doSend;$("msg").addEventListener("input",grow);
+$("msg").addEventListener("keydown",function(e){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();doSend()}});
+
+/* busca de vagas */
+function links(){
+  var t=$("vTermo").value.trim()||"estágio",c=$("vCidade").value.trim(),m=$("vMod").value,q=encodeURIComponent;
+  var mt=m==="remoto"?" remoto":m==="híbrido"?" híbrido":"";
+  var wt=m==="remoto"?"&f_WT=2":m==="híbrido"?"&f_WT=3":m==="presencial"?"&f_WT=1":"";
+  return [
+    ["Google","A busca mais ampla: junta vagas de vários sites.","https://www.google.com/search?q="+q("vagas "+t+" "+c+mt)],
+    ["LinkedIn","Bom pra achar empresas grandes e seguir recrutadores.","https://www.linkedin.com/jobs/search/?keywords="+q(t)+"&location="+q(c||"Brasil")+wt],
+    ["Indeed","Muita vaga, dá pra filtrar por data e local.","https://br.indeed.com/jobs?q="+q(t)+"&l="+q(c)],
+    ["Gupy","Onde muita empresa abre processo seletivo de estágio.","https://portal.gupy.io/job-search/term="+q(t)],
+    ["Vagas.com","Mais uma fonte pra não ficar só em um site.","https://www.google.com/search?q="+q("site:vagas.com.br "+t+" "+c)],
+    ["CIEE","Agente de integração: cadastre-se e filtre por curso e cidade.","https://portal.ciee.org.br/"]
+  ];
+}
+function renderLinks(){
+  $("vLinks").innerHTML=links().map(function(l){return '<div class="card job"><div><h3>'+l[0]+'</h3><p class="mute">'+l[1]+'</p></div><a href="'+esc(l[2])+'" target="_blank" rel="noopener noreferrer" aria-label="Abrir busca no '+l[0]+'">Abrir</a></div>'}).join("");
+}
+function setTermos(list){
+  var box=$("vTermos");box.innerHTML="";
+  list.forEach(function(t){var b=document.createElement("button");b.className="chip";b.textContent=t;b.onclick=function(){$("vTermo").value=t;box.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x===b)});renderLinks()};box.appendChild(b)});
+}
+async function openVagas(){
+  show("vagas");renderLinks();
+  if(sent<1){$("vInfo").textContent="Conta pra mim seu curso e seus interesses na conversa e eu preencho a busca por você. Por enquanto, preenche aí embaixo.";return}
+  if(profAt===sent)return;
+  $("vInfo").textContent="Lendo seu perfil na conversa…";
+  var p="Leia a conversa e extraia o perfil do estudante. Responda só com JSON no formato {\"cidade\":\"\",\"modalidade\":\"presencial|híbrido|remoto|qualquer\",\"termos\":[\"...\"]}. Em termos, coloque de 3 a 5 buscas curtas em português para vagas de estágio que combinem com o curso e os interesses (exemplo: estágio marketing digital). Se não souber cidade ou modalidade, deixe cidade vazia e modalidade qualquer. Não invente nada que o estudante não disse.\n\nConversa:\n"+hist.slice(-14).map(function(m){return(m.r==="u"?"Estudante: ":"Estagia+: ")+m.t}).join("\n");
+  try{
+    var response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"profile",prompt:p})});
+    var data=await response.json();
+    if(!response.ok)throw new Error(data.error||"Falha ao ler o perfil.");
+    var raw=data.text||"{}";
+    var j=JSON.parse(raw.replace(/^```(?:json)?\s*/i,"").replace(/\s*```$/,""));
+    var ts=(j.termos||[]).filter(function(x){return typeof x==="string"}).slice(0,5);
+    if(ts.length){setTermos(ts);$("vTermo").value=ts[0];var f=$("vTermos").firstChild;if(f)f.classList.add("on")}
+    if(j.cidade)$("vCidade").value=j.cidade;
+    if(["presencial","híbrido","remoto"].indexOf(j.modalidade)>-1)$("vMod").value=j.modalidade;
+    $("vInfo").textContent=ts.length?"Montei buscas com base no que você me contou. Dá pra ajustar tudo aí embaixo.":"Não consegui tirar termos da conversa. Preenche a busca aí embaixo.";
+    profAt=sent;renderLinks();
+  }catch(e){$("vInfo").textContent="Não consegui ler seu perfil agora. Preenche a busca aí embaixo.";}
+}
+["vTermo","vCidade"].forEach(function(i){$(i).addEventListener("input",renderLinks)});
+$("vMod").addEventListener("change",renderLinks);
+$("findBtn").onclick=openVagas;$("vBack").onclick=function(){show("chat");scrollEnd()};
+
+/* avaliação */
+function buildForm(){
+  $("tasks").innerHTML=TASKS.map(function(t,i){return '<label class="chk"><input type="checkbox" name="task" value="'+i+'"><span>'+t+'</span></label>'}).join("");
+  $("items").innerHTML=ITEMS.map(function(t,i){var s="";for(var n=1;n<=5;n++){s+='<input type="radio" name="r'+i+'" id="r'+i+'_'+n+'" value="'+n+'"><label for="r'+i+'_'+n+'">'+n+'</label>'}
+    return '<fieldset><legend>'+t+'</legend><div class="sc">'+s+'</div></fieldset>'}).join("");
+}
+function resetForm(){
+  $("consent").checked=false;$("curso").value="";$("exp").selectedIndex=0;
+  ["ajudou","confuso","errado","acess"].forEach(function(k){$(k).value=""});
+  document.querySelectorAll("#v-test input[type=checkbox],#items input").forEach(function(i){i.checked=false});
+}
+$("finish").onclick=function(){show("test")};
+$("backChat").onclick=function(){show("chat");scrollEnd()};
+$("again").onclick=function(){show("chat");scrollEnd()};
+$("sendTest").onclick=async function(){
+  if(!$("consent").checked){toast("Confirma a autorização pra enviar.");return}
+  var r=[];for(var i=0;i<ITEMS.length;i++){var c=document.querySelector('input[name="r'+i+'"]:checked');if(!c){toast("Falta responder: “"+ITEMS[i]+"”.");return}r.push(+c.value)}
+  var tk=TASKS.map(function(_,i){return document.querySelector('input[name=task][value="'+i+'"]').checked});
+  var doc={ts:Date.now(),curso:$("curso").value.trim(),exp:$("exp").value,tk:tk,r:r,ajudou:$("ajudou").value.trim(),confuso:$("confuso").value.trim(),errado:$("errado").value.trim(),acess:$("acess").value.trim(),msgs:sent};
+  var saved=false;this.disabled=true;
+  try{
+    var response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"save-test",doc:doc})});
+    var result=await response.json();
+    saved=response.ok&&result.saved===true;
+  }catch(e){console.error(e)}
+  this.disabled=false;
+  $("thanksMsg").textContent=saved?"Sua avaliação foi enviada e vai ajudar a Estagia+ a ficar melhor pra outros estudantes.":"Não consegui enviar sua avaliação agora. Avisa o grupo responsável e tenta de novo mais tarde.";
+  if(saved)resetForm();
+  show("thanks");
+};
+
+/* resultados */
+function summary(P){
+  var n=P.length,im=ITEMS.map(function(_,i){return avg(P.map(function(p){return p.r[i]}))});
+  var bi=im.indexOf(Math.max.apply(null,im)),wi=im.indexOf(Math.min.apply(null,im));
+  var tc=TASKS.map(function(_,i){return P.filter(function(p){return p.tk&&p.tk[i]}).length});
+  var tb=tc.indexOf(Math.max.apply(null,tc)),tw=tc.indexOf(Math.min.apply(null,tc));
+  var err=P.filter(function(p){return p.errado}).length;
+  return "Foram avaliados "+n+(n===1?" estudante":" estudantes")+". A média geral foi "+f1(avg(im))+" (escala de 1 a 5). O item mais bem avaliado foi “"+ITEMS[bi]+"” ("+f1(im[bi])+") e o menos bem avaliado foi “"+ITEMS[wi]+"” ("+f1(im[wi])+"). A função mais usada foi “"+TASKS[tb]+"” ("+tc[tb]+" de "+n+") e a menos usada foi “"+TASKS[tw]+"” ("+tc[tw]+" de "+n+"). "+err+" de "+n+" relataram algo errado, estranho ou injusto.";
+}
+$("resBtn").onclick=async function(){
+  show("res");var b=$("resBody");b.innerHTML='<p class="mute">Carregando…</p>';
+  var P=[];
+  var pin=window.prompt("Digite o PIN de administração para ver as avaliações:");
+  if(!pin){b.innerHTML='<p>Consulta cancelada.</p>';return}
+  try{
+    var response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"results",pin:pin})});
+    var data=await response.json();
+    if(!response.ok)throw new Error(data.error||"Não autorizado.");
+    P=data.results||[];
+  }catch(e){b.innerHTML='<p>Não consegui carregar os resultados. Confira o PIN de administração.</p>';return}
+  P=P.filter(function(p){return p&&p.r&&p.r.length===ITEMS.length});
+  var n=P.length;
+  if(!n){b.innerHTML='<div class="card"><p><b>Ainda não chegou nenhuma avaliação.</b></p><p class="mute" style="margin:0">Manda o link do app pra galera, pede pra usar a conversa e responder a avaliação no final.</p></div>';return}
+  var im=ITEMS.map(function(_,i){return avg(P.map(function(p){return p.r[i]}))});
+  var h='<div class="card"><p class="mute">Média geral</p><p class="big">'+f1(avg(im))+'<span class="mute" style="font-size:20px;font-family:Figtree,sans-serif;font-weight:600"> de 5</span></p><p class="mute" style="margin:8px 0 0">'+n+(n===1?" avaliação":" avaliações")+'</p></div>';
+  h+='<div class="card"><h3>Nota por item</h3><div style="height:8px"></div>'+ITEMS.map(function(t,i){return '<div class="bar"><div class="t">'+t+'</div><div class="tr"><i style="width:'+(im[i]/5*100)+'%"></i></div><b>'+f1(im[i])+'</b></div>'}).join("")+'</div>';
+  h+='<div class="card"><h3>Funções usadas</h3><div style="height:8px"></div>'+TASKS.map(function(t,i){var c=P.filter(function(p){return p.tk&&p.tk[i]}).length;return '<div class="bar g"><div class="t">'+t+' ('+c+' de '+n+')</div><div class="tr"><i style="width:'+(c/n*100)+'%"></i></div><b>'+Math.round(c/n*100)+'%</b></div>'}).join("")+'</div>';
+  h+='<div class="card"><h3>Resumo pro relatório</h3><textarea id="sum" readonly rows="9">'+esc(summary(P))+'</textarea><button class="btn pink" id="copyBtn" style="margin-top:10px">Copiar resumo</button></div>';
+  var com=P.map(function(p,i){var x=[["Ajudou",p.ajudou],["Confuso",p.confuso],["Errado ou injusto",p.errado],["Acessibilidade",p.acess]].filter(function(y){return y[1]});
+    return x.length?'<div class="card"><h3>'+esc(p.curso||"Participante "+(i+1))+'</h3>'+x.map(function(y){return '<p style="margin:6px 0 0"><b>'+y[0]+':</b> '+esc(y[1])+'</p>'}).join("")+'</div>':""}).join("");
+  b.innerHTML=h+(com?'<h2>Comentários</h2>'+com:"");
+  $("copyBtn").onclick=function(){var ta=$("sum");ta.focus();ta.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}toast(ok?"Resumo copiado.":"Texto selecionado: usa o Copiar do seu aparelho.")};
+};
+$("resBack").onclick=function(){show("chat")};
+
+buildForm();renderLinks();
+bubble("a",WELCOME);renderChips();
+window.scrollTo(0,0);
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function(){ navigator.serviceWorker.register("/sw.js").catch(function(e){console.warn("PWA:",e)}); });
+}
+</script>
+</body>
+</html>

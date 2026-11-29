@@ -1,0 +1,17 @@
+{
+  "name": "Estagia+",
+  "short_name": "Estagia+",
+  "description": "Sua parceira de primeiro estágio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6D28D9",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
